@@ -1,5 +1,5 @@
 # Overview
-[Get Started](https://github.com/spexnetworks/aoform/wiki/Get-Started)}
+[Get Started](https://github.com/spexnetworks/aoform/wiki/Get-Started)
 
 [Compatibility](https://github.com/spexnetworks/aoform/wiki/Compatibility)
 # Usage
