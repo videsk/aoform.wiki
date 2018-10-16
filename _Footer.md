@@ -1,1 +1,1 @@
-Develop with ✋ 🤚 by SPEX™ Networks.
+Develop with ✋ 🤚 by **SPEX™ Networks**.
